@@ -13,15 +13,29 @@ Paper: **Polynomial trajectory planning for aggressive quadrotor flight in dense
 Published in: *International Journal of Robotics Research*, Springer  
 Year: 2016   
 
+Usable for optimization of: 
+* Time only (`NonlinearOptimizationParameters::kRichterTime`)
+* Time and free derivatives (`NonlinearOptimizationParameters::kRichterTimeAndConstraints`)
+
 ### [Burri et al.](#burri-et-al)
 Paper: **Real-Time Visual-Inertial Mapping, Re-localization and Planning Onboard MAVs in Previously Unknown Environments**  
 Published in: *IEEE Int. Conf. on Intelligent Robots and Systems* (IROS)  
 Year: 2015  
+
+Usable for optimization of: 
+* Time only (`NonlinearOptimizationParameters::kSquaredTime`)
+* Time and free derivatives (`NonlinearOptimizationParameters::kSquaredTimeAndConstraints`)
 
 ### [Mellinger and Kumar](#mellinger-and-kumar)
 Paper: **Minimum Snap Trajectory Generation and Control for Quadrotors**    
 Published in: *IEEE International Conference on Robotics and Automation* (ICRA)  
 Year: 2011  
 
+Usable for optimization of: 
+* Time only (`NonlinearOptimizationParameters::kMellingerOuterLoop`)  
+
 ### [Segment violation](#segment-violation)
+
+Usable for optimization of: 
+* Time only 
 
