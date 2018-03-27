@@ -1,6 +1,6 @@
 Optimization for:
-* Time only (Burri, Richter, Mellinger and Segment violation)
-* Time and free constraints (Burri and Richter)
+* Time only ([Burri](#burri-et-al), [Richter](#richter-et-al), [Mellinger](#melling-and-kumar) and [Segment violation](#segment-violation))
+* Time and free constraints ([Burri](#burri-et-al) and [Richter](#richter-et-al))
 
 Methods implemented:  
 1. C. Richter, A. Bry, and N. Roy, “**Polynomial trajectory planning for aggressive quadrotor flight in dense indoor environments,**” in *International Journal of Robotics Research*, Springer, 2016.
@@ -8,11 +8,11 @@ Methods implemented:
 3. D. Mellinger and V. Kumar, "**Minimum Snap Trajectory Generation and Control for Quadrotors**"
 4. Segment violation
 
-### Richter et al.
+### [Richter et al.](#richter-et-al)
 
-### Burri et al.
+### [Burri et al.](#burri-et-al)
 
-### Mellinger and Kumar
+### [Mellinger and Kumar](#mellinger-and-kumar)
 
-### Segment violation
+### [Segment violation](#segment-violation)
 
