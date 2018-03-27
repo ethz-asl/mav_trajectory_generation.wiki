@@ -9,10 +9,19 @@ Methods implemented:
 4. Segment violation
 
 ### [Richter et al.](#richter-et-al)
+Paper: **Polynomial trajectory planning for aggressive quadrotor flight in dense indoor environments**  
+Published in: *International Journal of Robotics Research*, Springer  
+Year: 2016   
 
 ### [Burri et al.](#burri-et-al)
+Paper: **Real-Time Visual-Inertial Mapping, Re-localization and Planning Onboard MAVs in Previously Unknown Environments**  
+Published in: *IEEE Int. Conf. on Intelligent Robots and Systems* (IROS)  
+Year: 2015  
 
 ### [Mellinger and Kumar](#mellinger-and-kumar)
+Paper: **Minimum Snap Trajectory Generation and Control for Quadrotors**    
+Published in: *IEEE International Conference on Robotics and Automation* (ICRA)  
+Year: 2011  
 
 ### [Segment violation](#segment-violation)
 
