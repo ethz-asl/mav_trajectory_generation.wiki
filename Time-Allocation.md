@@ -30,6 +30,13 @@ Usable for optimization of:
 * Time only (`NonlinearOptimizationParameters::kRichterTime`)
 * Time and free derivatives (`NonlinearOptimizationParameters::kRichterTimeAndConstraints`)
 
+Objective function:  
+* Time only:   
+* Time and Free derivatives:    
+![jp](https://user-images.githubusercontent.com/17544220/38019910-2e6f41c2-3279-11e8-9602-1e861b05b520.png "Objective function Richter for all polynomials")  
+![cqc](https://user-images.githubusercontent.com/17544220/38019908-2e30f9bc-3279-11e8-8fdc-5f3d997da955.png "Objective function Richter for a single polynomial")  
+![j](https://user-images.githubusercontent.com/17544220/38019909-2e538e3c-3279-11e8-9dee-fe08a881743c.png "Objective function Richter")  
+
 
 ### [Burri et al.](#burri-et-al)
 Paper: **Real-Time Visual-Inertial Mapping, Re-localization and Planning Onboard MAVs in Previously Unknown Environments**  
