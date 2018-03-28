@@ -51,7 +51,10 @@ Published in: *IEEE International Conference on Robotics and Automation* (ICRA)
 Year: 2011  
 
 Usable for optimization of: 
-* Time only (`NonlinearOptimizationParameters::kMellingerOuterLoop`):    
+* Time only (`NonlinearOptimizationParameters::kMellingerOuterLoop`):  
+<img src="https://user-images.githubusercontent.com/17544220/38021405-0544f040-327d-11e8-9d92-86d5c0c31f70.png" height="30" />  <br />
+<img src="https://user-images.githubusercontent.com/17544220/38021406-0560c428-327d-11e8-87c6-8d0b1ccf1886.png" height="60" />  <br />
+<img src="https://user-images.githubusercontent.com/17544220/38021407-0583bf46-327d-11e8-8ac5-d784736da1ad.png" height="100" />  <br />  
 
 
 ### [Segment violation](#segment-violation)
