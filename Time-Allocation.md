@@ -29,6 +29,7 @@ Year: 2016
 Usable for optimization of: 
 * Time only (`NonlinearOptimizationParameters::kRichterTime`):    
 * Time and free derivatives (`NonlinearOptimizationParameters::kRichterTimeAndConstraints`):  
+<img src="https://user-images.githubusercontent.com/17544220/38020829-8bba3e8e-327b-11e8-9b36-5ca2cb3fb609.png" height="100" />  <br />
 
 
 ### [Burri et al.](#burri-et-al)
